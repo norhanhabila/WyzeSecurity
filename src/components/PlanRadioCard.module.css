@@ -1,0 +1,138 @@
+.card {
+  position: relative;
+  display: flex;
+  align-items: start;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  border: 1.5px solid #e2e8f0;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.selected {
+  border-color: #4E2FD2;
+  box-shadow: 0 0 0 3px rgba(78, 47, 210, 0.08), 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.unselected:hover {
+  border-color: #cbd5e1;
+  background-color: #f8fafc;
+}
+
+.radioCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  border: 2px solid #cbd5e1;
+  flex-shrink: 0;
+  transition: all 0.2s ease-in-out;
+  background-color: #ffffff;
+}
+
+.radioCircleSelected {
+  border-color: #4E2FD2;
+}
+
+.radioDot {
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 9999px;
+  background-color: #4E2FD2;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: start;
+  gap: 1rem;
+}
+
+.textDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.priceCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex-shrink: 0;
+  padding-left: 0.5rem;
+}
+
+.originalPrice {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  text-decoration: line-through;
+  font-weight: 500;
+  margin-bottom: 0.125rem;
+}
+
+.perMonth {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.title {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 0.95rem;
+}
+
+.price {
+  font-weight: 800;
+  color: #4E2FD2;
+  font-size: 0.95rem;
+}
+
+.description {
+  font-size: 0.75rem;
+  color: #64748b;
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.375rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed #f1f5f9;
+}
+
+@media (min-width: 640px) {
+  .featuresGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 11px;
+  color: #475569;
+}
+
+.featureIcon {
+  color: #10b981;
+  flex-shrink: 0;
+}

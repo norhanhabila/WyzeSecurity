@@ -1,0 +1,81 @@
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  user-select: none;
+  height: 1.5rem;
+}
+
+.btn {
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  outline: none;
+}
+
+.btn svg {
+  display: block;
+}
+
+.btnMinusDisabled {
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.btnMinusActive {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #475569;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.02);
+}
+
+.btnMinusActive:hover {
+  background-color: #f8fafc;
+  color: #1e293b;
+  border-color: #cbd5e1;
+}
+
+.btnMinusActive:active {
+  transform: scale(0.9);
+}
+
+.btnPlusDisabled {
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.btnPlusActive {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #475569;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.02);
+}
+
+.btnPlusActive:hover {
+  background-color: #f8fafc;
+  color: #1e293b;
+  border-color: #cbd5e1;
+}
+
+.btnPlusActive:active {
+  transform: scale(0.9);
+}
+
+.value {
+  width: 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #1e293b;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
